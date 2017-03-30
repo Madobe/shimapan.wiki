@@ -1,16 +1,14 @@
 Shimapan makes the following commands available by default:
 
-```
-!ban
-!help
-!kick
-!mute
-!punish
-!role
-!unban
-!unmute
-!unpunish
-```
+* [!ban](https://github.com/Madobe/shimapan/wiki/Default-Commands#!ban)
+* [!help](https://github.com/Madobe/shimapan/wiki/Default-Commands#!help)
+* [!kick](https://github.com/Madobe/shimapan/wiki/Default-Commands#!kick)
+* [!mute](https://github.com/Madobe/shimapan/wiki/Default-Commands#!mute)
+* [!punish](https://github.com/Madobe/shimapan/wiki/Default-Commands#!punish)
+* [!role](https://github.com/Madobe/shimapan/wiki/Default-Commands#!role)
+* [!unban](https://github.com/Madobe/shimapan/wiki/Default-Commands#!unban)
+* [!unmute](https://github.com/Madobe/shimapan/wiki/Default-Commands#!unmute)
+* [!unpunish](https://github.com/Madobe/shimapan/wiki/Default-Commands#!unpunish)
 
 in addition to the [custom command management commands](Custom-Commands).
 
