@@ -1,9 +1,9 @@
 Shimapan has the four following commands to manage custom commands:
 
-* !addcom <trigger> <output>
-* !delcom <trigger>
-* !editcom <trigger> <output>
-* !listcom
+* `!addcom <trigger> <output>`
+* `!delcom <trigger>`
+* `!editcom <trigger> <output>`
+* `!listcom`
 
 The input variables are as such:
 * `<trigger>` The keyword that will be used to call the command. For example, to make `!flip`, you would do `!addcom flip <output>`.
