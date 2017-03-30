@@ -12,7 +12,7 @@ Shimapan makes the following commands available by default:
 
 in addition to the [custom command management commands](Custom-Commands).
 
-The command `applyforabsence` is only available on the Aramis Clan Discord server.
+The command `!applyforabsence` is only available on the Aramis Clan Discord server.
 
 ## !ban
 
