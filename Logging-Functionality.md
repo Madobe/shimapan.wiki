@@ -1,4 +1,4 @@
-Logging by Shimapan is done to a channel which -must- be named `#server-log`. The ability to set this via command is being considered.
+Logging by Shimapan is done to a channel which ***must*** be named `#server-log`. The ability to set this via command is being considered.
 
 Upon loading up the bot, it will proceed to traverse each server it is in and store the user details for each member of each server into the MySQL database.
 
