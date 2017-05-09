@@ -21,6 +21,8 @@ Current log events:
 
 # Moderation Log
 
+Moderation logs are written to a channel specified by `!set modlog_channel <channel>`.
+
 Current log events:
 
 * Mutes
