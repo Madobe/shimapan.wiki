@@ -1,7 +1,13 @@
-Shimapan makes the following commands available by default:
+Available to all:
+
+* [!applyforabsence](https://github.com/Madobe/shimapan/wiki/Default-Commands#applyforabsence)
+* [!help](https://github.com/Madobe/shimapan/wiki/Default-Commands#help)
+* [!invite](https://github.com/Madobe/shimapan/wiki/Default-Commands#invite)
+
+Moderator-only commands:
 
 * [!ban](https://github.com/Madobe/shimapan/wiki/Default-Commands#ban)
-* [!help](https://github.com/Madobe/shimapan/wiki/Default-Commands#help)
+* [!com](Custom-Commands)
 * [!kick](https://github.com/Madobe/shimapan/wiki/Default-Commands#kick)
 * [!mute](https://github.com/Madobe/shimapan/wiki/Default-Commands#mute)
 * [!punish](https://github.com/Madobe/shimapan/wiki/Default-Commands#punish)
@@ -9,69 +15,74 @@ Shimapan makes the following commands available by default:
 * [!unban](https://github.com/Madobe/shimapan/wiki/Default-Commands#unban)
 * [!unmute](https://github.com/Madobe/shimapan/wiki/Default-Commands#unmute)
 * [!unpunish](https://github.com/Madobe/shimapan/wiki/Default-Commands#unpunish)
+* [!user](https://github.com/Madobe/shimapan/wiki/Default-Commands#)
 
-in addition to the [custom command management commands](Custom-Commands).
+Administrator-only commands:
 
-The command `!applyforabsence` is only available on the Aramis Clan Discord server.
+* [!feed](https://github.com/Madobe/shimapan/wiki/Default-Commands#feed)
+* [!mod](https://github.com/Madobe/shimapan/wiki/Default-Commands#mod)
+* [!set](https://github.com/Madobe/shimapan/wiki/Default-Commands#set)
+
+# General-use Commands
+
+## !applyforabsence
+
+Writes a statement to the channel specified using `!set absence_log #channel`. Used to track people that will be excused for long absences from logging in. If no absence_log channel is set, this command does nothing.
+
+`!applyforabsence <reason>`
+
+## !help
+
+Returns a link to this wiki.
+
+`!help`
+
+## !invite
+
+Returns a link used to invite the bot.
+
+`!invite`
+
+# Moderator-only Commands
 
 ## !ban
-
-Required Permissions: BAN_MEMBERS
 
 Bans the mentioned user from the server. Discord stores a list of these bans in the server settings.
 
 `!ban <user>`
 
-* `<user>` This must be a mention of the user. Neither identifiers nor user IDs will work as a substitute (though the user ID can be used as a mention in the form `<@!000000000000000000>`.
-
-## !help
-
-Required Permissions: NONE
-
-Brings up help text. The text for this command is found in [lib/config/help-messages.yaml](https://github.com/Madobe/shimapan/blob/master/lib/config/help_messages.yaml).
-
-`!help <command>`
-
-* `<command>` Optional command name (eg. `!help ban`) that brings up more specific help information for the command specified. If not included, the generic help information is returned instead.
+* `<user>` This can be the person's username with or without discriminator, a mention or their ID.
 
 ## !kick
-
-Required Permissions: KICK_MEMBERS
 
 Kicks a user from the server. The kicked user can rejoin the server via an invite link.
 
 `!kick <user>`
 
-* `<user>` This must be a mention of the user. Neither identifiers nor user IDs will work as a substitute (though the user ID can be used as a mention in the form `<@!000000000000000000>`.
+* `<user>` This can be the person's username with or without discriminator, a mention or their ID.
 
 ## !mute
 
-Required Permissions: MANAGE_ROLES
-
-Mutes the selected user. This command requires that your server define a role called `Muted`. This role will then be applied to the user for the indicated time period.
+Mutes the selected user by adding the role set with `!set mute_role <role>` to them.
 
 `!mute <user> for <time> for <reason>`
 
-* `<user>` This must be a mention of the user. Neither identifiers nor user IDs will work as a substitute (though the user ID can be used as a mention in the form `<@!000000000000000000>`.
+* `<user>` This can be the person's username with or without discriminator, a mention or their ID.
 * `<time>` An alphanumeric indication of time. If no time unit is passed with it, it will default to seconds. The time units are parsed as `s = seconds`, `m = minutes`, `h = hours`, `d = days`. No other time units are available and word versions (eg. `2 minutes`) will register as seconds.
 * `<reason>` Optional argument that adds a reason for the mute. Currently does nothing and defaults internally to "No reason specified" if not given.
 
 ## !punish
 
-Required Permissions: MANAGE_ROLES
-
-Punishes the selected user. This command requires that your server define a role called `Shitpost`. This role will then be applied to the user for the indicated time period.
+Punishes the selected user by adding the role set with `!set punish_role <role>` to them.
 
 `!punish <user> for <time>`
 
-* `<user>` This must be a mention of the user. Neither identifiers nor user IDs will work as a substitute (though the user ID can be used as a mention in the form `<@!000000000000000000>`.
+* `<user>` This can be the person's username with or without discriminator, a mention or their ID.
 * `<time>` An alphanumeric indication of time. If no time unit is passed with it, it will default to seconds. The time units are parsed as `s = seconds`, `m = minutes`, `h = hours`, `d = days`. No other time units are available and word versions (eg. `2 minutes`) will register as seconds.
 
 ## !role
 
-Required Permissions: MANAGE_ROLES
-
-Gets the role ID for the role name given.
+Gets the role ID for the role whose name is given.
 
 `!role <name>`
 
@@ -79,30 +90,70 @@ Gets the role ID for the role name given.
 
 ## !unban
 
-Required Permissions: BAN_MEMBERS
-
 Lifts the ban from a user. The user will still have to reconnect via an instant invite link.
 
 `!unban <user>`
 
-* `<user>` This must be a mention of the user. Neither identifiers nor user IDs will work as a substitute (though the user ID can be used as a mention in the form `<@!000000000000000000>`.
+* `<user>` This can be the person's username with or without discriminator, a mention or their ID.
 
 ## !unmute
 
-Required Permissions: MANAGE_ROLES
-
-Removes the `Muted` role from the given user.
+Removes the role specified by `!set mute_role <role>` from the given user.
 
 `!unmute <user>`
 
-* `<user>` This must be a mention of the user. Neither identifiers nor user IDs will work as a substitute (though the user ID can be used as a mention in the form `<@!000000000000000000>`.
+* `<user>` This can be the person's username with or without discriminator, a mention or their ID.
 
 ## !unpunish
 
-Required Permissions: MANAGE_ROLES
-
-Removes the `Shitpost` role from the given user.
+Removes the role specified by `!set punish_role <role>` from the given user.
 
 `!unpunish <user>`
 
-* `<user>` This must be a mention of the user. Neither identifiers nor user IDs will work as a substitute (though the user ID can be used as a mention in the form `<@!000000000000000000>`.
+* `<user>` This can be the person's username with or without discriminator, a mention or their ID.
+
+# Admin-only Commands
+
+## !feed
+
+Specifies which feeds to allow or disallow. All logs are on by default. The channel this writes to is set with `!set serverlog_channel`.
+
+    !feed modlog <option>
+    !feed serverlog <option>
+    !feed flush
+    !feed list
+
+Options are set via `+option` or `-option`, or `-o000000000000000000` where the `o` is the short code for the modifier and the zeroes indicate an ID.
+
+    n    nick        Display name changes
+    r    role        Role additions or removals
+    e    edit        Message edits
+    d    delete      Message deletions
+    c    channel     Channel-specific message edits/deletions
+    v    voice       Voice channel joins, changes and leaves
+    m    mute        Mutes
+    p    punish      Punishments
+    b    ban         Bans
+
+For example, to block logging of display name changes on a user with the ID `125101574820200448`, you would use `!feed serverlog -n125101574820200448`. Multiple options may be chained on the same line.
+
+## !mod
+
+Adds a user to the list of moderators for the server. These users will enjoy elevated privileges with the bot, most notably the ability to ban.
+
+    !mod add <user>
+    !mod remove <user>
+    !mod list
+
+* `<user>` This can be the person's username with or without discriminator, a mention or their ID.
+
+The server owner does not need to be on this list to use the moderator commands.
+
+## !set
+
+Sets a variable for the server. There are 4 options that may be set:
+
+* `mute_role` The role to use with the `!mute` and `!unmute` commands.
+* `punish_role` The role to use with the `!punish` and `!unpunish` commands.
+* `serverlog_channel` The channel to use for logging display name changes, role changes, message edits/deletions and voice channel changes.
+* `modlog_channel` The channel to use for logging mutes, punishments, kicks and bans.
