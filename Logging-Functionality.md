@@ -29,3 +29,5 @@ Current log events:
 * Punishments
 * Kicks
 * Bans
+
+Moderation log events are non-specific. If they're on for one person, they're on for everybody. Vice versa.
