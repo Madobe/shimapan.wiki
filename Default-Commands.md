@@ -75,10 +75,11 @@ Mutes the selected user by adding the role set with `!set mute_role <role>` to t
 
 Punishes the selected user by adding the role set with `!set punish_role <role>` to them.
 
-`!punish <user> for <time>`
+`!punish <user> for <time> for <reason>`
 
 * `<user>` This can be the person's username with or without discriminator, a mention or their ID.
 * `<time>` An alphanumeric indication of time. If no time unit is passed with it, it will default to seconds. The time units are parsed as `s = seconds`, `m = minutes`, `h = hours`, `d = days`. No other time units are available and word versions (eg. `2 minutes`) will register as seconds.
+* `<reason>` Optional argument that adds a reason for the mute. Currently does nothing and defaults internally to "No reason specified" if not given.
 
 ## !role
 
