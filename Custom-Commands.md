@@ -1,26 +1,10 @@
-Shimapan has the four following commands to manage custom commands:
-
-* `!addcom <trigger> <output>`
-* `!delcom <trigger>`
-* `!editcom <trigger> <output>`
-* `!listcom`
+Shimapan uses the `!com` command to manage custom commands.
 
 The input variables are as such:
-* `<trigger>` The keyword that will be used to call the command. For example, to make `!flip`, you would do `!addcom flip <output>`.
+* `<action>` The action that will be performed. The four values allowed are `add`, `remove`, `edit` and `list`.
+* `<trigger>` The keyword that will be used to call the command. For example, to make `!flip`, you would do `!com add flip <output>`.
 * `<output>` What the command will output when called.
 
-Each of them requires the `MANAGE_MESSAGES` permission to be used.
+Adding, removing or editing custom commands requires server owner or moderator privileges, the latter of which is granted via the `!mod` command.
 
-Custom commands are saved into a YAML file at `lib/data/custom_commands.yaml`. This may change to MySQL in the future.
-
-The current format for the YAML file looks like this:
-
-```
-server_id:
-  trigger: output
-  trigger: output
-server_id:
-  trigger: output
-```
-
-...such that the resulting hash from parsing it allows calling with `hash[server_id][trigger]`.
+Custom commands now reside in a MySQL database.
