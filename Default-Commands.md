@@ -162,10 +162,18 @@ Removes a certain amount of messages from the channel.
 
 ## !set
 
-Sets a variable for the server. There are 5 options that may be set:
+Sets a variable for the server.
+
+`!set <option> <value>`
+
+There are 5 options that may be set:
 
 * `mute_role` The role to use with the `!mute` and `!unmute` commands.
 * `punish_role` The role to use with the `!punish` and `!unpunish` commands.
 * `serverlog_channel` The channel to use for logging display name changes, role changes, message edits/deletions and voice channel changes.
 * `absence_channel` The channel to use for `!applyforabsence`.
 * `modlog_channel` The channel to use for logging mutes, punishments, kicks and bans.
+
+For example:
+
+`!set serverlog_channel #serverlog`
