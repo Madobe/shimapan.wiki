@@ -50,9 +50,10 @@ Returns a link used to invite the bot.
 
 Bans the mentioned user from the server. Discord stores a list of these bans in the server settings.
 
-`!ban <user>`
+`!ban <user> <days>`
 
 * `<user>` This can be the person's username with or without discriminator, a mention or their ID.
+* `<days>` The amount of message history from the banned individual to delete. Default is 0 (no deletions).
 
 ## !kick
 
@@ -157,7 +158,7 @@ Removes a certain amount of messages from the channel.
 
 `!prune <amount>`
 
-* `amount` The amount of messages to remove. This must be a value between 2 and 100. The message with the command is also included in the messages deleted (ie. 2 will delete the `!prune 2` message and the message just above it).
+* `<amount>` The amount of messages to remove. This must be a value between 2 and 100. The message with the command is also included in the messages deleted (ie. 2 will delete the `!prune 2` message and the message just above it).
 
 ## !set
 
