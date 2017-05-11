@@ -21,6 +21,7 @@ Administrator-only commands:
 
 * [!feed](https://github.com/Madobe/shimapan/wiki/Default-Commands#feed)
 * [!mod](https://github.com/Madobe/shimapan/wiki/Default-Commands#mod)
+* [!prune](https://github.com/Madobe/shimapan/wiki/Default-Commands#prune)
 * [!set](https://github.com/Madobe/shimapan/wiki/Default-Commands#set)
 
 # General-use Commands
@@ -149,6 +150,14 @@ Adds a user to the list of moderators for the server. These users will enjoy ele
 * `<user>` This can be the person's username with or without discriminator, a mention or their ID.
 
 The server owner does not need to be on this list to use the moderator commands.
+
+## !prune
+
+Removes a certain amount of messages from the channel.
+
+`!prune <amount>`
+
+* `amount` The amount of messages to remove. This must be a value between 2 and 100. The message with the command is also included in the messages deleted (ie. 2 will delete the `!prune 2` message and the message just above it).
 
 ## !set
 
