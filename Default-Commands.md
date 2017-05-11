@@ -162,7 +162,7 @@ Removes a certain amount of messages from the channel.
 
 ## !set
 
-Sets a variable for the server. There are 4 options that may be set:
+Sets a variable for the server. There are 5 options that may be set:
 
 * `mute_role` The role to use with the `!mute` and `!unmute` commands.
 * `punish_role` The role to use with the `!punish` and `!unpunish` commands.
