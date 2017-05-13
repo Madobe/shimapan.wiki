@@ -4,19 +4,6 @@ Available to all:
 * [!help](https://github.com/Madobe/shimapan/wiki/Default-Commands#help)
 * [!invite](https://github.com/Madobe/shimapan/wiki/Default-Commands#invite)
 
-Moderator-only commands:
-
-* [!ban](https://github.com/Madobe/shimapan/wiki/Default-Commands#ban)
-* [!com](Custom-Commands)
-* [!kick](https://github.com/Madobe/shimapan/wiki/Default-Commands#kick)
-* [!mute](https://github.com/Madobe/shimapan/wiki/Default-Commands#mute)
-* [!punish](https://github.com/Madobe/shimapan/wiki/Default-Commands#punish)
-* [!role](https://github.com/Madobe/shimapan/wiki/Default-Commands#role)
-* [!unban](https://github.com/Madobe/shimapan/wiki/Default-Commands#unban)
-* [!unmute](https://github.com/Madobe/shimapan/wiki/Default-Commands#unmute)
-* [!unpunish](https://github.com/Madobe/shimapan/wiki/Default-Commands#unpunish)
-* [!user](https://github.com/Madobe/shimapan/wiki/Default-Commands#)
-
 Administrator-only commands:
 
 * [!feed](https://github.com/Madobe/shimapan/wiki/Default-Commands#feed)
