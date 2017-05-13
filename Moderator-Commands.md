@@ -9,7 +9,7 @@ Commands here are only usable by the server owner and those on the moderator lis
 * [!unban](https://github.com/Madobe/shimapan/wiki/Moderator-Commands#unban)
 * [!unmute](https://github.com/Madobe/shimapan/wiki/Moderator-Commands#unmute)
 * [!unpunish](https://github.com/Madobe/shimapan/wiki/Moderator-Commands#unpunish)
-* [!user](https://github.com/Madobe/shimapan/wiki/Moderator-Commands#)
+* [!user](https://github.com/Madobe/shimapan/wiki/Moderator-Commands#user)
 
 ## !ban
 
@@ -77,5 +77,13 @@ Removes the role specified by `!set mute_role <role>` from the given user.
 Removes the role specified by `!set punish_role <role>` from the given user.
 
 `!unpunish <user>`
+
+* `<user>` This can be the person's username with or without discriminator, a mention or their ID.
+
+## !user
+
+Gets the ID for the specified user.
+
+`!user <user>`
 
 * `<user>` This can be the person's username with or without discriminator, a mention or their ID.
