@@ -4,13 +4,6 @@ Available to all:
 * [!help](https://github.com/Madobe/shimapan/wiki/Default-Commands#help)
 * [!invite](https://github.com/Madobe/shimapan/wiki/Default-Commands#invite)
 
-Administrator-only commands:
-
-* [!feed](https://github.com/Madobe/shimapan/wiki/Default-Commands#feed)
-* [!mod](https://github.com/Madobe/shimapan/wiki/Default-Commands#mod)
-* [!prune](https://github.com/Madobe/shimapan/wiki/Default-Commands#prune)
-* [!set](https://github.com/Madobe/shimapan/wiki/Default-Commands#set)
-
 # General-use Commands
 
 ## !applyforabsence
