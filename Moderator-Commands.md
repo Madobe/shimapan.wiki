@@ -1,5 +1,3 @@
-# Moderator-only Commands
-
 ## !ban
 
 Bans the mentioned user from the server. Discord stores a list of these bans in the server settings.
