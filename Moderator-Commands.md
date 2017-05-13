@@ -1,3 +1,16 @@
+Moderator-only commands:
+
+* [!ban](https://github.com/Madobe/shimapan/wiki/Default-Commands#ban)
+* [!com](Custom-Commands)
+* [!kick](https://github.com/Madobe/shimapan/wiki/Default-Commands#kick)
+* [!mute](https://github.com/Madobe/shimapan/wiki/Default-Commands#mute)
+* [!punish](https://github.com/Madobe/shimapan/wiki/Default-Commands#punish)
+* [!role](https://github.com/Madobe/shimapan/wiki/Default-Commands#role)
+* [!unban](https://github.com/Madobe/shimapan/wiki/Default-Commands#unban)
+* [!unmute](https://github.com/Madobe/shimapan/wiki/Default-Commands#unmute)
+* [!unpunish](https://github.com/Madobe/shimapan/wiki/Default-Commands#unpunish)
+* [!user](https://github.com/Madobe/shimapan/wiki/Default-Commands#)
+
 ## !ban
 
 Bans the mentioned user from the server. Discord stores a list of these bans in the server settings.
