@@ -1,15 +1,15 @@
 Commands here are only usable by the server owner and those on the moderator list.
 
-* [!ban](https://github.com/Madobe/shimapan/wiki/Default-Commands#ban)
+* [!ban](https://github.com/Madobe/shimapan/wiki/Moderator-Commands#ban)
 * [!com](Custom-Commands)
-* [!kick](https://github.com/Madobe/shimapan/wiki/Default-Commands#kick)
-* [!mute](https://github.com/Madobe/shimapan/wiki/Default-Commands#mute)
-* [!punish](https://github.com/Madobe/shimapan/wiki/Default-Commands#punish)
-* [!role](https://github.com/Madobe/shimapan/wiki/Default-Commands#role)
-* [!unban](https://github.com/Madobe/shimapan/wiki/Default-Commands#unban)
-* [!unmute](https://github.com/Madobe/shimapan/wiki/Default-Commands#unmute)
-* [!unpunish](https://github.com/Madobe/shimapan/wiki/Default-Commands#unpunish)
-* [!user](https://github.com/Madobe/shimapan/wiki/Default-Commands#)
+* [!kick](https://github.com/Madobe/shimapan/wiki/Moderator-Commands#kick)
+* [!mute](https://github.com/Madobe/shimapan/wiki/Moderator-Commands#mute)
+* [!punish](https://github.com/Madobe/shimapan/wiki/Moderator-Commands#punish)
+* [!role](https://github.com/Madobe/shimapan/wiki/Moderator-Commands#role)
+* [!unban](https://github.com/Madobe/shimapan/wiki/Moderator-Commands#unban)
+* [!unmute](https://github.com/Madobe/shimapan/wiki/Moderator-Commands#unmute)
+* [!unpunish](https://github.com/Madobe/shimapan/wiki/Moderator-Commands#unpunish)
+* [!user](https://github.com/Madobe/shimapan/wiki/Moderator-Commands#)
 
 ## !ban
 
