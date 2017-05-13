@@ -8,6 +8,7 @@ Current log events:
 
 * A user joins the server
 * A user leaves the server
+* A user changes usernames
 * A user changes display names
 * A user has a role added
 * A user has a role removed
