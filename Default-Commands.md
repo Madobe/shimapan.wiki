@@ -4,6 +4,7 @@ Commands on this page are available for all users.
 * [!help](#help)
 * [!invite](#invite)
 * [!names](#names)
+* [!userinfo](#userinfo)
 
 # General-use Commands
 
@@ -30,5 +31,13 @@ Returns a link used to invite the bot.
 Returns the past 20 usernames and nicknames for the specified user.
 
 `!names <user>`
+
+* `<user>` This can be the person's username with or without discriminator, a mention or their ID.
+
+## !userinfo
+
+Returns some basic information about the user specified. Account creation dates are guesstimates made by reversing Discord's algorithm and may be off by a bit. No guarantees on how long it'll work either (they could swap it tomorrow even). Join dates and orders are inaccurate for anybody that was in the server when the bot joined. Anybody after that should be accurate.
+
+`!userinfo <user>`
 
 * `<user>` This can be the person's username with or without discriminator, a mention or their ID.
