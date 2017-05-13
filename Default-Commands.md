@@ -1,8 +1,9 @@
 Commands on this page are available for all users.
 
-* [!applyforabsence](https://github.com/Madobe/shimapan/wiki/Default-Commands#applyforabsence)
-* [!help](https://github.com/Madobe/shimapan/wiki/Default-Commands#help)
-* [!invite](https://github.com/Madobe/shimapan/wiki/Default-Commands#invite)
+* [!applyforabsence](#applyforabsence)
+* [!help](#help)
+* [!invite](#invite)
+* [!names](#names)
 
 # General-use Commands
 
@@ -23,3 +24,11 @@ Returns a link to this wiki.
 Returns a link used to invite the bot.
 
 `!invite`
+
+## !names
+
+Returns the past 20 usernames and nicknames for the specified user.
+
+`!names <user>`
+
+* `<user>` This can be the person's username with or without discriminator, a mention or their ID.
