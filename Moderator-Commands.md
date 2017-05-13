@@ -1,4 +1,4 @@
-Moderator-only commands:
+Commands here are only usable by the server owner and those on the moderator list.
 
 * [!ban](https://github.com/Madobe/shimapan/wiki/Default-Commands#ban)
 * [!com](Custom-Commands)
