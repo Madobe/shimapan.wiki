@@ -5,3 +5,4 @@
 * [Admin Commands](Administrator-Commands)
 * [Custom Commands](Custom-Commands)
 * [Logging Functionality](Logging-Functionality)
+* [Rake Tasks](Rakes)
