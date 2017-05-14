@@ -23,3 +23,7 @@ Opens an irb shell with all the bot's managers, models, utilities, etc. already 
 ### `rake test`
 
 Also known as `rake test:regular`. Just runs every single test in the spec folder. If you want to run specific tests, each one needs to also run with `setup_test.rb` included because that's what sets up the connections.
+
+## Migrations
+
+For migrations, you're better off searching the Ruby on Rails documentation. This project utilizes the [active_record_migrations gem](https://github.com/rosenfeld/active_record_migrations) which just wraps the Rails tasks.
