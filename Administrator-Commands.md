@@ -4,6 +4,7 @@ Commands on this page are only usable by users with the administrator permission
 * [!mod](#mod)
 * [!prune](#prune)
 * [!set](#set)
+* [!unset](#unset)
 
 ## !feed
 
@@ -65,3 +66,11 @@ There are 5 options that may be set:
 For example:
 
 `!set serverlog_channel #serverlog`
+
+## !unset
+
+Unsets a variable for the server.
+
+`!unset <option>`
+
+* `option` Possible values are the same as for `!set`.
