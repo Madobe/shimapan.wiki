@@ -4,6 +4,7 @@ Commands on this page are available for all users.
 * [!help](#help)
 * [!invite](#invite)
 * [!names](#names)
+* [!serverinfo](#serverinfo)
 * [!userinfo](#userinfo)
 
 # General-use Commands
@@ -33,6 +34,10 @@ Returns the past 20 usernames and nicknames for the specified user.
 `!names <user>`
 
 * `<user>` This can be the person's username with or without discriminator, a mention or their ID.
+
+## !serverinfo
+
+Returns basic information about the server this command is called on.
 
 ## !userinfo
 
